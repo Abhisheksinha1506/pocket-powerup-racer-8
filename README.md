@@ -8,6 +8,9 @@ Top-down combat racer with eight power-ups. Feature-complete build: 21 events, 1
 
 **Play it:** https://pocket-powerup-racer-8.vercel.app
 
+
+![pocket-powerup-racer-8 Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Car classes and health** — vehicles span Class C through
