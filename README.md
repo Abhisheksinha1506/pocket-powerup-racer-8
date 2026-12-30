@@ -8,29 +8,7 @@ Top-down combat racer with eight power-ups. Feature-complete build: 21 events, 1
 
 **Play it:** https://pocket-powerup-racer-8.vercel.app
 
-![pocket-powerup-racer-8 Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
-        UI["render.js, sim.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["tint, trace, gap, building"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of Pocket Powerup Racer 8](docs/screenshot.jpg)
 
 ## Features
 
